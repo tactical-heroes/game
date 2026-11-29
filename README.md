@@ -1,6 +1,6 @@
 # Tactical Heroes
 
-Tactical Heroes is a Unity 6 cross-platform turn-based strategy game with
+Tactical Heroes is a Unity 7 cross-platform turn-based strategy game with
 multiplayer, inspired by classic Heroes of Might and Magic V-style gameplay.
 
 The project targets Windows, Linux, macOS, Android, and iOS. It is built as one
@@ -15,8 +15,8 @@ technology choices are documented in the `docs/` folder.
 
 Core technologies:
 
-* Unity 6
-* C#
+* Unity 7
+* C# 14 and .NET 10
 * UI Toolkit
 * MVVM
 * VContainer
@@ -35,8 +35,11 @@ See `docs/technology-stack.md` for the approved stack and detailed links.
 Recommended editor version:
 
 ```text
-Unity 6000.4.9f1
+Unity 7000.0.0a22
 ```
+
+Windows builds use CoreCLR by default. Android builds use IL2CPP and require
+Android 8.0 (API level 26) or later.
 
 Repository setup expects:
 
@@ -48,7 +51,7 @@ Repository setup expects:
 
 1. Clone the repository.
 2. Make sure Git LFS files are pulled.
-3. Open the project folder in Unity 6.
+3. Open the project folder in the Unity Editor version listed above.
 4. Let Unity restore packages and import assets.
 5. Open the bootstrap scene or the relevant development scene.
 
