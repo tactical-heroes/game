@@ -1,6 +1,6 @@
 ## Project Overview
 
-This repository contains a Unity 6 cross-platform turn-based strategy game with
+This repository contains a Unity 7 cross-platform turn-based strategy game with
 multiplayer, inspired by classic Heroes of Might and Magic V-style gameplay.
 Target platforms: Windows, Linux, Android, iOS, and macOS.
 
